@@ -1,0 +1,100 @@
+:root {
+  /* Brand Accent — OnePlus Red */
+  --color-primary: #F5010C;
+  --color-primary-hover: #D9000A;
+  --color-primary-active: #B50008;
+  --color-primary-tint: rgba(245, 1, 12, 0.08);
+  --color-primary-tint-hover: rgba(245, 1, 12, 0.14);
+  --color-primary-glow: rgba(245, 1, 12, 0.25);
+
+  /* Light Theme (Default OxygenOS Canvas) */
+  --bg-page: #F6F7F9;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-surface-secondary: #EDEFF2;
+  --bg-surface-glass: rgba(255, 255, 255, 0.82);
+  --bg-surface-glass-border: rgba(0, 0, 0, 0.06);
+
+  /* Typography Colors */
+  --text-primary: #121214;
+  --text-secondary: #585A60;
+  --text-tertiary: #8C8E96;
+  --text-inverse: #FFFFFF;
+  --text-on-primary: #FFFFFF;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(0, 0, 0, 0.06);
+  --border-medium: rgba(0, 0, 0, 0.12);
+  --border-focus: var(--color-primary);
+
+  /* Functional Status Colors */
+  --color-matched-bg: #E7F8EE;
+  --color-matched-text: #0E7B44;
+  --color-matched-border: rgba(14, 123, 68, 0.2);
+
+  --color-missing-bg: #FEECEB;
+  --color-missing-text: #D51A1A;
+  --color-missing-border: rgba(213, 26, 26, 0.2);
+
+  --color-warning-bg: #FFF7E6;
+  --color-warning-text: #B76E00;
+  --color-info-bg: #EBF4FE;
+  --color-info-text: #1967D2;
+
+  /* Shadows — Soft, layered OxygenOS feel */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.04), 0 2px 6px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.07), 0 4px 12px rgba(0, 0, 0, 0.03);
+  --shadow-float: 0 24px 60px rgba(0, 0, 0, 0.12), 0 8px 20px rgba(0, 0, 0, 0.04);
+  --shadow-glow: 0 8px 25px var(--color-primary-glow);
+
+  /* Radius — Signature large roundness */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-fast: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-normal: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-spring: 340ms cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+/* Dark Theme Overrides */
+[data-theme="dark"] {
+  --bg-page: #0E0F12;
+  --bg-surface: #18191E;
+  --bg-surface-elevated: #212228;
+  --bg-surface-secondary: #272830;
+  --bg-surface-glass: rgba(24, 25, 30, 0.85);
+  --bg-surface-glass-border: rgba(255, 255, 255, 0.08);
+
+  --text-primary: #F4F5F7;
+  --text-secondary: #A0A3AD;
+  --text-tertiary: #6E717B;
+  --text-inverse: #121214;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.16);
+
+  --color-matched-bg: rgba(34, 197, 94, 0.14);
+  --color-matched-text: #4ADE80;
+  --color-matched-border: rgba(74, 222, 128, 0.3);
+
+  --color-missing-bg: rgba(245, 1, 12, 0.15);
+  --color-missing-text: #FF6666;
+  --color-missing-border: rgba(255, 102, 102, 0.3);
+
+  --color-warning-bg: rgba(234, 179, 8, 0.14);
+  --color-warning-text: #FACC15;
+  --color-info-bg: rgba(59, 130, 246, 0.14);
+  --color-info-text: #60A5FA;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+  --shadow-float: 0 24px 60px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 8px 25px rgba(245, 1, 12, 0.35);
+}
