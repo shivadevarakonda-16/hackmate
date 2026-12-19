@@ -76,7 +76,7 @@ const LandingPage = () => {
                 >
                   <span className="demo-avatar">👨‍💻</span>
                   <div style={{ textAlign: 'left' }}>
-                    <div style={{ fontWeight: 700 }}>Aarav (Leader)</div>
+                    <div style={{ fontWeight: 700 }}>Shiva (Leader)</div>
                     <div style={{ fontSize: '0.72rem', opacity: 0.8 }}>Missing Python & ML</div>
                   </div>
                 </button>
@@ -88,7 +88,7 @@ const LandingPage = () => {
                 >
                   <span className="demo-avatar">🤖</span>
                   <div style={{ textAlign: 'left' }}>
-                    <div style={{ fontWeight: 700 }}>Rohan (Candidate)</div>
+                    <div style={{ fontWeight: 700 }}>Chandu (Candidate)</div>
                     <div style={{ fontSize: '0.72rem', opacity: 0.8 }}>ML & Python Expert</div>
                   </div>
                 </button>
@@ -124,15 +124,15 @@ const LandingPage = () => {
             <div className="preview-skills">
               <div className="skill-item covered">
                 <span>✓ React</span>
-                <span className="contributor">Aarav</span>
+                <span className="contributor">Shiva</span>
               </div>
               <div className="skill-item covered">
                 <span>✓ Node.js</span>
-                <span className="contributor">Aarav</span>
+                <span className="contributor">Shiva</span>
               </div>
               <div className="skill-item covered">
                 <span>✓ MongoDB</span>
-                <span className="contributor">Aarav</span>
+                <span className="contributor">Shiva</span>
               </div>
               <div className="skill-item missing">
                 <span>! Python</span>
