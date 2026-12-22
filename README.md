@@ -5,20 +5,6 @@
 
 > **HackMate** is a full-stack MERN web platform designed to solve college hackathon team formation. Through intelligent **Skill-Gap Analysis** and a **Complementary-Skill Matching Engine**, HackMate analyzes a team's current technical coverage against competition requirements and recruits candidates who fill the exact missing gaps.
 
----
-
-## 🌟 OxygenOS Design Language
-HackMate is built from scratch with custom CSS adhering to the calm, smooth, and premium **OnePlus OxygenOS** design system:
-- **Large Rounded Geometry**: 24–32px card radiuses, pill buttons (`border-radius: 9999px`), rounded inputs (16–20px), and smooth chips.
-- **Color Palette**: Neutral off-white (`#F6F7F9`) and deep charcoal (`#0E0F12`) canvas with **OnePlus Red (`#F5010C`)** used purposefully for primary actions, active states, and score accents.
-- **Pastel Tints**: Matched skills in soft mint green (`#E7F8EE`), missing skills in soft red (`#FEECEB`).
-- **Smooth Motion & Micro-Interactions**: Spring-like hover/press scale on cards, animated SVG `ProgressRing` counting up from 0%, skeleton loaders, and floating toast notifications.
-- **Glassmorphism**: Backdrop blur (`backdrop-filter: blur(18px)`) on top navbar, floating bottom navigation, and dialog modals.
-- **Responsive Adaptive Layout**: Fixed desktop sidebar drawer, mobile floating bottom navigation bar, and desktop modals morphing into bottom sheets on mobile.
-- **Theme Switcher**: Smooth instant toggle between OxygenOS Light and Dark modes.
-
----
-
 ## 🗂️ Project Structure
 
 ```text
