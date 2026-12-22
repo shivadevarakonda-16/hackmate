@@ -1,7 +1,6 @@
 # HackMate — Hackathon Teammate Matching & Skill-Gap Analysis Platform
 
 [![MERN Stack](https://img.shields.io/badge/Stack-MERN-green.svg)](https://reactjs.org/)
-[![Design Language](https://img.shields.io/badge/Design-OnePlus%20OxygenOS-red.svg)](https://oneplus.com)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen.svg)]()
 
 > **HackMate** is a full-stack MERN web platform designed to solve college hackathon team formation. Through intelligent **Skill-Gap Analysis** and a **Complementary-Skill Matching Engine**, HackMate analyzes a team's current technical coverage against competition requirements and recruits candidates who fill the exact missing gaps.
