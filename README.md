@@ -177,6 +177,3 @@ npm run dev
 6. Routing is automatically handled by the included [`vercel.json`](file:///home/shiva/.gemini/antigravity/scratch/hackmate/frontend/vercel.json).
 
 ---
-
-## 🛡️ License
-MIT License. Built for collegiate innovation.
